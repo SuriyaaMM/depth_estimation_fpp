@@ -1,0 +1,34 @@
+[project]
+name = "fpp"
+version = "0.1.0"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "bpy>=5.2.0",
+    "embreex>=4.4.0.post1",
+    "h5py>=3.16.0",
+    "imagecodecs>=2026.8.16",
+    "matplotlib>=3.10.9",
+    "numpy>=2.4.4",
+    "opencv-python-headless>=4.13.0.92",
+    "openexr>=3.5.1",
+    "pandas>=3.0.3",
+    "piq>=0.8.0",
+    "rembg[gpu]>=2.0.69",
+    "rtree>=1.4.1",
+    "ruff>=0.16.8",
+    "scipy>=1.18.0",
+    "segmentation-models-pytorch>=0.5.0",
+    "tabulate>=0.10.0",
+    "tifffile>=2026.7.31",
+    "torch>=2.13.0",
+    "torchvision>=0.28.0",
+    "transformers>=5.8.1",
+    "trimesh>=5.0.0",
+    "zarr>3",
+]
+
+[tool.setuptools]
+packages = ["models", "datasets", "utils"]
+
+[[tool.uv.index]]
+url = "https://download.pytorch.org/whl/cu126"

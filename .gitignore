@@ -1,0 +1,16 @@
+best/
+data/
+__pycache__/
+.venv/
+eshwar_codes/
+log/
+notebooks/
+shell/
+predictions/
+other/
+models/
+metrics/
+logs/
+data/
+.ruff_cache/
+uv.lock
